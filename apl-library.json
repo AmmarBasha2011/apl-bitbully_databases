@@ -1,20 +1,20 @@
 {
-  "name": "bitbully_databases",
-  "package": "bitbully-databases",
-  "version": "1.0.0",
-  "title": "مكتبة bitbully_databases — مكتبة bitbully_databases للغة APL للغة APL",
-  "description": "مكتبة bitbully_databases للغة APL. كلمات عربية للغة APL تلف حزمة bitbully_databases.",
-  "entry": "bitbully_databases_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "bitbully-databases"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "bitbully_databases"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-bitbully_databases"
+ "name": "bitbully_databases",
+ "package": "bitbully-databases",
+ "version": "1.0.0",
+ "title": "مكتبة bitbully_databases للغة APL",
+ "description": "مكتبة bitbully_databases للغة APL. كلمات عربية للغة APL تلف حزمة bitbully_databases.",
+ "entry": "bitbully_databases_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "bitbully-databases"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "bitbully_databases"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-bitbully_databases"
 }
